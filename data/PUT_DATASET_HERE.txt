@@ -1,0 +1,7 @@
+Place Fake.csv and True.csv in this folder.
+
+Expected columns:
+- title
+- text
+
+The project does not include a third-party dataset. Check the dataset's license/terms before downloading or redistributing it.
