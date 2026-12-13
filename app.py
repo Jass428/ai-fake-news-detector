@@ -16,7 +16,7 @@ st.set_page_config(
     layout="wide"
 )
 
-MODEL_FILE = "models/fake_news_model.pkl"
+MODEL_FILE = "fake_news_model.pkl"
 
 # ---------------- LOAD MODEL ----------------
 
